@@ -1,0 +1,265 @@
+.black-phone {
+  background: black;
+}
+.black {
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+}
+
+.header-img {
+  background-image: url(../public/img/header-img.png);
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+}
+.noaniq {
+  margin-right: -100px;
+  margin-top: -50px;
+}
+.yaxshi {
+  padding-right: -80px;
+}
+.products {
+  margin-top: -80px;
+}
+.english {
+  margin-top: -50px;
+}
+.three {
+  font-weight: 490;
+}
+.head-button {
+  padding: 35px;
+  padding-right: 35px;
+  border-radius: 50%;
+  background: black;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.hade-button {
+  height: 57px;
+  border-radius: 78px;
+  background: linear-gradient(rgb(55, 54, 54));
+  flex-wrap: wrap;
+}
+.hade-button p {
+  padding-top: 15px;
+  flex-wrap: wrap;
+}
+.head-butto {
+  margin-top: 250px;
+}
+.pishir {
+  display: flex;
+  justify-content: start;
+  padding: 20px;
+}
+.yoqdi {
+  background-color: #ed7b49;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+.yoqdi-img {
+  padding-top: 90px;
+}
+.wild {
+  color: black;
+  font-weight: 700;
+  font-size: 60px;
+}
+.pastga {
+  padding-top: 150px;
+}
+/* ajoyib */
+.ajoyib {
+  background-color: #ed7b49;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  display: flex;
+}
+.one {
+  background-color: #72a080;
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  padding-top: 150px;
+  border-radius: 180px;
+  margin: 50px;
+  margin: 0 auto;
+}
+.two {
+  background-color: #a95d50;
+  background-size: cover;
+  background-position: center;
+  border-radius: 180px;
+  margin: 50px;
+  margin: 0 auto;
+  height: 400px;
+}
+.tree {
+  background-color: #abafd6;
+  background-size: cover;
+  background-position: center;
+  border-radius: 180px;
+  padding-top: 100px;
+  margin: 50px;
+  margin: 0 auto;
+  height: 400px;
+}
+.one img {
+  margin-top: -150px;
+}
+.tree img {
+  margin-top: -100px;
+}
+
+.one {
+  margin-top: 100px;
+}
+.two {
+  margin-top: 00px;
+}
+.tree {
+  margin-top: 100px;
+}
+.button {
+  width: 182px;
+  height: 47px;
+  border-radius: 36px;
+  background-color: #72a080;
+  margin-top: 30px;
+}
+.buttonli {
+  width: 182px;
+  height: 47px;
+  border-radius: 36px;
+  background-color: #a95d50;
+  margin-top: 30px;
+}
+.buttonni {
+  width: 182px;
+  height: 47px;
+  border-radius: 36px;
+  background-color: #abafd6;
+  margin-top: 30px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-transform: none;
+}
+.artzon {
+  background-color: #ed7b49;
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  padding: 30px;
+}
+.art-text {
+  padding-top: 150px;
+}
+
+/* foydali */
+
+.foydali {
+  background-color: #ed7b49;
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  padding: 30px;
+}
+.yarimdan-biri {
+  background: #be5a4b;
+  background-position: center;
+  background-size: cover;
+  min-height: 600px;
+  max-width: 650px;
+  padding: 10px;
+  border-radius: 0px 200px 0px 0px;
+}
+.textcha {
+  font-size: 13px;
+}
+.foydalimi {
+  padding-top: 200px;
+}
+.foydasi {
+  height: 300px;
+}
+
+.gaplar {
+  background: #e9a8c6;
+}
+
+.gapir {
+  padding-top: 150px;
+}
+.fantaziya {
+  border: 1px solid black;
+}
+.fantaziyalar {
+  border: 1px solid white;
+}
+
+.uy-xona {
+  background: #f5afb9;
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+}
+
+.uy {
+  padding-top: 100px;
+}
+
+.nuqta-text {
+  background: #ec4844;
+  background-position: center;
+  background-size: cover;
+  min-height: 600px;
+  max-width: 400px;
+  padding: 10px;
+}
+
+.nuqtadan-biri {
+  background: #abafd6;
+  background-position: center;
+  background-size: cover;
+  min-height: 600px;
+  max-width: 700px;
+  padding: 10px;
+  border-radius: 0px 200px 0px 0px;
+}
+.textni {
+  background: #f5afb9;
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  padding: 100px;
+}
+
+.shirinlik {
+  background: #f5afb9;
+  background-position: center;
+  background-size: cover;
+  height: 100%;
+  padding-block: 300px;
+}
+
+.footer {
+  background: #be5a4b;
+  background-position: center;
+  background-size: cover;
+  min-height: 1000px;
+}
+
+.imglar {
+  margin-block: 100px;
+}
